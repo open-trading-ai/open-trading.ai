@@ -1,0 +1,7 @@
+services:
+  ot-site-ai:
+    image: ${OT_SITE_AI_IMAGE:-ghcr.io/open-trading-ai/site-ai:latest}
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${OT_SITE_AI_PORT:-8088}:8080"
