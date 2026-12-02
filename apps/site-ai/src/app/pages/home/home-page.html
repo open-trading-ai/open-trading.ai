@@ -1,0 +1,128 @@
+<section class="hero ot-container" aria-labelledby="hero-title">
+  <div class="hero__copy ot-motion-hero">
+    <p class="hero__eyebrow">
+      <img
+        class="hero__mark"
+        src="/brand/app-icon-ot.svg"
+        alt=""
+        decoding="async"
+      />
+      <span>OpenTrading</span>
+    </p>
+    <h1 id="hero-title" class="hero__title">
+      A trading workstation you can actually run.
+    </h1>
+    <p class="hero__lede">
+      Charts, exchanges, and AI workflows in one place — try the hosted demo, or
+      clone the source and own the stack.
+    </p>
+    <div class="hero__actions">
+      <a
+        class="ot-btn ot-btn--primary"
+        [href]="urls.demo"
+        rel="noopener noreferrer"
+        >Try the demo</a
+      >
+      <a
+        class="ot-btn ot-btn--ghost"
+        [href]="urls.github"
+        rel="noopener noreferrer"
+        >View on GitHub</a
+      >
+    </div>
+  </div>
+
+  <div
+    class="hero__demo ot-motion-hero-delay"
+    aria-label="Live product preview"
+  >
+    <div class="demo-chrome ot-motion-demo-pulse">
+      <div class="demo-chrome__bar">
+        <span class="demo-chrome__dots" aria-hidden="true"></span>
+        <span class="demo-chrome__url">demo.open-trading.ai</span>
+        <a
+          class="demo-chrome__open"
+          [href]="urls.demo"
+          rel="noopener noreferrer"
+          target="_blank"
+          >Open</a
+        >
+      </div>
+      <div class="demo-chrome__stage">
+        <iframe
+          class="demo-chrome__frame"
+          title="OpenTrading hosted demo"
+          [src]="demoSrc"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+        <div class="demo-chrome__fallback">
+          <p>
+            Live frame prefers the hosted demo. If your browser blocks the
+            embed, open it full-screen.
+          </p>
+          <a
+            class="ot-btn ot-btn--primary"
+            [href]="urls.demo"
+            rel="noopener noreferrer"
+            >Launch demo</a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section
+  class="features ot-container ot-motion-reveal"
+  aria-labelledby="features-title"
+>
+  <h2 id="features-title" class="ot-section-title">One job per surface</h2>
+  <p class="ot-section-lede">
+    No purple pitch deck. Four things the product is for — and the license line
+    we will not bury.
+  </p>
+  <ul class="features__list">
+    @for (feature of features; track feature.title) {
+    <li class="features__item">
+      <h3 class="features__title">{{ feature.title }}</h3>
+      <p class="features__body">{{ feature.body }}</p>
+    </li>
+    }
+  </ul>
+</section>
+
+<section class="approach ot-container" aria-labelledby="approach-title">
+  <div class="approach__panel">
+    <h2 id="approach-title" class="ot-section-title">Built to be understood</h2>
+    <p class="ot-section-lede">
+      We care more about a workstation you can audit than a landing page that
+      promises alpha. Read the approach — then decide if the demo earns five
+      minutes.
+    </p>
+    <div class="approach__actions">
+      <a class="ot-btn ot-btn--ghost" routerLink="/about"
+        >About &amp; approach</a
+      >
+      <a
+        class="ot-btn ot-btn--ghost"
+        [href]="urls.developers"
+        rel="noopener noreferrer"
+        >Build on OpenTrading</a
+      >
+    </div>
+  </div>
+</section>
+
+<section class="risk ot-container" aria-labelledby="risk-title">
+  <h2 id="risk-title" class="risk__title">Risk, plainly</h2>
+  <p class="risk__body">
+    Markets can erase capital. OpenTrading does not execute trades for you as a
+    broker, does not guarantee outcomes, and is not financial advice. The hosted
+    demo shows the product under a legal gate — accept it there before you dig
+    in.
+  </p>
+  <a [href]="urls.demo" rel="noopener noreferrer"
+    >Hosted disclaimer &amp; privacy →</a
+  >
+</section>

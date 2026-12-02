@@ -1,0 +1,24 @@
+<header class="header">
+  <div class="header__inner ot-container">
+    <a class="header__brand" routerLink="/" aria-label="OpenTrading home">
+      <img
+        class="header__mark"
+        src="/brand/app-icon-ot.svg"
+        alt=""
+        decoding="async"
+      />
+      <span class="header__wordmark">OpenTrading</span>
+    </a>
+    <nav class="header__nav" aria-label="Primary">
+      <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }"
+        >Home</a
+      >
+      <a routerLink="/about" routerLinkActive="is-active">About</a>
+      <a [href]="urls.developers" rel="noopener noreferrer">Developers</a>
+      <a [href]="urls.github" rel="noopener noreferrer">GitHub</a>
+    </nav>
+    <a class="ot-btn ot-btn--primary header__cta" [href]="urls.demo" rel="noopener noreferrer">
+      Try the demo
+    </a>
+  </div>
+</header>
