@@ -5,4 +5,6 @@ export const siteUrls = {
   license: 'https://github.com/open-trading-ai/OpenTrading/blob/dev/LICENSE',
   developers: 'https://open-trading.dev/',
   forum: 'https://forum.open-trading.ai/',
+  buyMeACoffee: 'https://buymeacoffee.com/interchouette',
+  paypal: 'https://paypal.me/interchouette',
 } as const;
