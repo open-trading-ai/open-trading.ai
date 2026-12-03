@@ -31,16 +31,31 @@ Image: `ghcr.io/open-trading-ai/site-ai:latest`
 
 ## Deploy
 
-1. **Image** — push to `dev` (or run **Publish site-ai image** in Actions).
-   That builds and pushes `ghcr.io/open-trading-ai/site-ai:latest`.
-   Lint/build CI alone does **not** publish a container.
-2. **VPS** — from `/srv/itc-vps` (after uploading Makefile/compose stubs):
+Keep the GHCR package **private**. Compose cannot pull with a PAT from `.env`
+alone; the VPS logs into `ghcr.io` via `make login-ghcr-ot` before pull.
 
-```bash
-cd /srv/itc-vps
-make upload-ot-site-ai   # once, if stubs not on the VPS yet
-make update-ot-site-ai   # pull image + recreate container
-make update-apache       # if Apache confs changed
+1. **Image** — push to `dev` (or run **Publish site-ai image** in Actions) so
+   `ghcr.io/open-trading-ai/site-ai:latest` exists.
+2. **Laptop** — upload stubs: `cd …/itc-vps && make upload-ot-site-ai`
+   (and upload the updated Makefile / `make upload-apache` if needed).
+3. **VPS** — `/srv/open-trading.ai/.env` (`chmod 600`) with:
+
+```text
+GHCR_USERNAME=OpenTradingAI
+GHCR_TOKEN=<PAT with read:packages>
 ```
 
-Use **`make update-ot-site-ai`**, not a bare `update-ot-site-ai` shell command.
+Package inherited access for OpenTradingAI / gRoussac is enough; keep the
+package private. Compose stubs live under `/srv/itc-vps/open-trading.ai/`
+(uploaded); the sibling `/srv/open-trading.ai/.env` is only for GHCR login.
+
+4. Upload the **updated Makefile** from the laptop, then on the VPS:
+
+```bash
+cd /opt2/itc-vps && make upload   # or at least sync Makefile to the VPS
+ssh itc-vps
+cd /srv/itc-vps
+make update-ot-site-ai   # docker login + pull + recreate
+```
+
+Run Make **on the VPS**, not on the laptop.
