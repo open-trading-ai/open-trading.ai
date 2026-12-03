@@ -7,4 +7,5 @@ export const siteUrls = {
   forum: 'https://forum.open-trading.ai/',
   buyMeACoffee: 'https://buymeacoffee.com/interchouette',
   paypal: 'https://paypal.me/interchouette',
+  revolut: 'https://revolut.me/interchouette',
 } as const;
