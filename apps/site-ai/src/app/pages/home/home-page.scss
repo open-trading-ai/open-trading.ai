@@ -18,6 +18,11 @@
   padding-block: 3.5rem 4.5rem;
 }
 
+.hero__copy {
+  max-width: 28rem;
+  justify-self: end;
+}
+
 .hero h1 {
   margin: 0;
   font-family: var(--ot-font-display);
@@ -33,7 +38,7 @@
 }
 
 .hero__statement {
-  margin: 2.25rem 0 0.75rem;
+  margin: 0 0 1rem;
   font-family: var(--ot-font-display);
   font-size: clamp(1.7rem, 2.5vw, 2.2rem);
   line-height: 1.15;
@@ -76,94 +81,6 @@
   color: var(--ot-text-muted);
   font-family: var(--ot-font-mono);
   font-size: 0.625rem;
-}
-
-.hero__scene {
-  position: relative;
-  display: grid;
-  place-items: center;
-  align-self: stretch;
-  min-width: 0;
-  min-height: 33rem;
-}
-
-.hero__grid {
-  position: absolute;
-  inset: 0 -3rem;
-  background-image: radial-gradient(#ffffff1f 0.6px, transparent 0.6px);
-  background-size: 8px 8px;
-  mask-image: radial-gradient(ellipse at center, #000 15%, transparent 70%);
-}
-
-.scene__chart {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  color: #c7c9cf;
-}
-
-.scene__toucan {
-  position: relative;
-  z-index: 1;
-  width: min(100%, 29rem);
-  margin-top: -1.5rem;
-  filter: drop-shadow(0 24px 28px #0007);
-}
-
-.scene__coordinate {
-  position: absolute;
-  top: 0.5rem;
-  right: 0;
-  color: var(--ot-text-muted);
-  font-family: var(--ot-font-mono);
-  font-size: 0.5625rem;
-  letter-spacing: 0.08em;
-}
-
-.scene__baseline {
-  position: absolute;
-  inset: auto 0 4.75rem;
-  display: flex;
-  justify-content: space-between;
-  padding-top: 0.7rem;
-  border-top: 1px solid #a7a9af55;
-  color: var(--ot-text-muted);
-  font-family: var(--ot-font-mono);
-  font-size: 0.5rem;
-  letter-spacing: 0.1em;
-}
-
-.scene__baseline::before,
-.scene__baseline::after {
-  position: absolute;
-  top: -3px;
-  width: 5px;
-  height: 5px;
-  background: var(--ot-text-muted);
-  content: '';
-}
-
-.scene__baseline::after {
-  right: 0;
-}
-
-.scene__caption {
-  position: absolute;
-  bottom: 0.75rem;
-  left: 0;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin: 0;
-  font-family: var(--ot-font-mono);
-  color: var(--ot-text-muted);
-  font-size: 0.625rem;
-}
-
-.scene__cross {
-  color: var(--ot-text);
-  font-size: 1.5rem;
 }
 
 .hero__rail {
@@ -461,14 +378,6 @@
     gap: 1rem;
   }
 
-  .hero__scene {
-    min-height: 29rem;
-  }
-
-  .scene__toucan {
-    margin-top: 0;
-  }
-
   .hero__edition {
     display: none;
   }
@@ -506,7 +415,11 @@
   .hero__body {
     grid-template-columns: 1fr;
     gap: 2rem;
-    padding-block: 2.5rem 1.5rem;
+    padding-block: 2.5rem 3rem;
+  }
+
+  .hero__copy {
+    justify-self: start;
   }
 
   .hero h1 {
@@ -514,38 +427,12 @@
   }
 
   .hero__statement {
-    margin-top: 1.75rem;
     font-size: 1.85rem;
   }
 
   .hero__description {
     max-width: 28rem;
     font-size: 0.9375rem;
-  }
-
-  .hero__scene {
-    min-height: 24rem;
-    max-width: 32rem;
-    width: 100%;
-    margin-inline: auto;
-  }
-
-  .scene__toucan {
-    width: 80%;
-    max-width: 23rem;
-  }
-
-  .scene__baseline {
-    bottom: 3.25rem;
-  }
-
-  .scene__coordinate {
-    font-size: 0.5rem;
-  }
-
-  .scene__caption {
-    bottom: 0;
-    font-size: 0.5625rem;
   }
 
   .hero__rail-inner {

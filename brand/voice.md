@@ -30,8 +30,8 @@ before you install.
 ## Visual identity
 
 - OT is the navigation mark and favicon. Render the wordmark as real text.
-- The existing colorful toucan is the mascot. Keep its colors against charcoal,
-  white and restrained gray surfaces; do not recolor the site blue to match it.
+- The colorful toucan is a small footer accent, not a hero illustration or a
+  chart overlay. Keep its colors; do not recolor the site blue to match it.
 - Use Instrument Serif for editorial product headings, IBM Plex Sans for body
   text, and IBM Plex Mono for small labels. Fonts are self-hosted with their OFL
   license files in the public fonts directory.
@@ -41,8 +41,8 @@ before you install.
 
 ## Image sources
 
-The hero uses an optimized export of the supplied
-`OpenTrading Toucan Brand Identity Sheet (10).png`; originals are unchanged.
+The footer uses a small optimized export of the supplied
+`OpenTrading Toucan Brand Identity Sheet (8).png`; originals are unchanged.
 The workstation preview is a browser capture of the public hosted demo, showing
 market charts and a watchlist without private accounts or credentials. It is not
 a live quote feed. Retake the capture when the interface changes rather than
