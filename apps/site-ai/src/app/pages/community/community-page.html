@@ -1,63 +1,112 @@
-<article class="community ot-container">
-  <header class="community__header ot-motion-hero">
-    <p class="community__eyebrow">Community</p>
-    <h1 class="community__title">Forum guidelines</h1>
-    <p class="community__lede">
-      The OpenTrading forum is for support, development talk, showcases, and
-      announcements — not for trading tips dressed as certainty.
+<article class="editorial ot-container">
+  <header class="editorial__header ot-motion-hero">
+    <p class="ot-eyebrow">Community / Build, share, learn</p>
+    <h1>Good tools.<br /><em>Better together.</em></h1>
+    <p class="editorial__lede">
+      Share a workflow, ask a technical question or help improve the
+      workstation. The OpenTrading community is a place to learn about the
+      software, not to sell trading signals.
     </p>
+    <div class="editorial__links">
+      <a class="ot-btn ot-btn--primary" [href]="urls.forum"
+        >Open the forum <span aria-hidden="true">↗</span></a
+      >
+      <a class="ot-btn ot-btn--ghost" [href]="urls.developers"
+        >For developers <span aria-hidden="true">↗</span></a
+      >
+    </div>
   </header>
 
-  <section class="community__section ot-motion-reveal" aria-labelledby="community-expect">
-    <h2 id="community-expect">What belongs</h2>
-    <ul>
-      <li>
-        <strong>Support</strong> — install issues, hosted demo questions, honest
-        “I tried X” reports.
-      </li>
-      <li>
-        <strong>Development</strong> — architecture, MCP, patches, and build
-        paths. Prefer GitHub for durable code review.
-      </li>
-      <li>
-        <strong>Showcase</strong> — screenshots and workflows you built on
-        OpenTrading. Credit sources; no stolen assets.
-      </li>
-      <li>
-        <strong>Announcements</strong> — release notes and project notices from
-        maintainers.
-      </li>
-    </ul>
-  </section>
-
-  <section class="community__section" aria-labelledby="community-rules">
-    <h2 id="community-rules">House rules</h2>
-    <ul>
-      <li>Be precise. Insults and drive-by dunking get removed.</li>
-      <li>
-        No investment advice, signal spam, or “guaranteed returns” pitches.
-      </li>
-      <li>No phishing, malware, or credential farming. Ever.</li>
-      <li>
-        Trading involves risk of loss. Software is not a broker, advisor, or
-        promise of performance.
-      </li>
-      <li>Accounts are local first. Keep passwords strong; no shared logins.</li>
-    </ul>
-  </section>
-
-  <section class="community__section" aria-labelledby="community-mod">
-    <h2 id="community-mod">Moderation</h2>
-    <p>
-      Maintainers may edit, lock, or remove posts that break these rules or put
-      other people at risk. Repeated abuse ends in a ban. If something looks
-      wrong, report it rather than feeding it.
-    </p>
-    <p class="community__links">
-      <a class="ot-btn ot-btn--primary" [href]="urls.forum" rel="noopener noreferrer"
-        >Open the forum</a
+  <div class="editorial__body">
+    <nav class="editorial__nav" aria-label="On this page">
+      <a routerLink="." fragment="conversations"
+        ><span>01</span> Conversations</a
       >
-      <a class="ot-btn ot-btn--ghost" routerLink="/about">About OpenTrading</a>
-    </p>
-  </section>
+      <a routerLink="." fragment="guidelines"><span>02</span> Guidelines</a>
+      <a routerLink="." fragment="moderation"><span>03</span> Moderation</a>
+    </nav>
+    <div class="editorial__content">
+      <section id="conversations" aria-labelledby="community-expect">
+        <h2 id="community-expect">Bring something useful.</h2>
+        <ul class="conversations">
+          <li>
+            <span class="ot-eyebrow">01 / Support</span>
+            <h3>Work through a problem.</h3>
+            <p>
+              Describe your setup, the steps you took and what happened. Remove
+              secrets and private information from logs before sharing them.
+            </p>
+          </li>
+          <li>
+            <span class="ot-eyebrow">02 / Development</span>
+            <h3>Make the tools better.</h3>
+            <p>
+              Discuss architecture, indicators, MCP tools and integrations. Use
+              the source repository for reproducible bug reports and code
+              contributions.
+            </p>
+          </li>
+          <li>
+            <span class="ot-eyebrow">03 / Showcase</span>
+            <h3>Share how you work.</h3>
+            <p>
+              Show a workspace, an integration or a workflow you built. Explain
+              what it does and credit the work behind it.
+            </p>
+          </li>
+          <li>
+            <span class="ot-eyebrow">04 / Project</span>
+            <h3>Follow what changes.</h3>
+            <p>
+              Find release notes and announcements from the maintainers. Check
+              the documentation for current setup and development guidance.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="guidelines" aria-labelledby="community-rules">
+        <h2 id="community-rules">Keep the conversation constructive.</h2>
+        <ul class="guidelines">
+          <li>
+            <strong>Be respectful and specific.</strong> Challenge an idea
+            without attacking the person behind it.
+          </li>
+          <li>
+            <strong>No investment advice or signal spam.</strong> Do not promote
+            guaranteed returns or present speculation as certainty.
+          </li>
+          <li>
+            <strong>Protect private information.</strong> Never post API keys,
+            passwords, session tokens or someone else's personal data.
+          </li>
+          <li>
+            <strong>Share responsibly.</strong> No phishing, malware, misleading
+            promotions or content you do not have permission to publish.
+          </li>
+          <li>
+            <strong>Keep risk in perspective.</strong> Software and model
+            outputs do not eliminate the possibility of financial loss.
+          </li>
+        </ul>
+      </section>
+
+      <section id="moderation" aria-labelledby="community-mod">
+        <h2 id="community-mod">A space worth taking care of.</h2>
+        <p>
+          Maintainers may edit, lock or remove posts that violate these
+          guidelines or put others at risk. Repeated abuse may lead to a ban.
+          Report a concern rather than escalating it in the thread.
+        </p>
+        <div class="editorial__links">
+          <a class="ot-text-link" [href]="urls.forum"
+            >Join the forum <span aria-hidden="true">↗</span></a
+          >
+          <a class="ot-text-link" routerLink="/about"
+            >Read our approach <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    </div>
+  </div>
 </article>

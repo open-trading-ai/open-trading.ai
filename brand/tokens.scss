@@ -1,19 +1,19 @@
-// OpenTrading marketing color tokens (from product surfaces).
-// Product UI keeps Noto; marketing sites use brand type tokens below.
-
 :root {
-  --ot-body-bg: #131722;
+  --ot-body-bg: #111316;
   --ot-surface: #1e222d;
   --ot-surface-elevated: #2a2e39;
-  --ot-border: #2a2e39;
-  --ot-text: #d1d4dc;
-  --ot-text-muted: #787b86;
-  --ot-primary: #2962ff;
-  --ot-primary-hover: #1e53e5;
-  --ot-on-primary: #ffffff;
+  --ot-border: #303339;
+  --ot-text: #f2f1ed;
+  --ot-text-muted: #a7a9af;
+  --ot-primary: #f2f1ed;
+  --ot-primary-hover: #ffffff;
+  --ot-on-primary: #111316;
+  --ot-paper: #eeede8;
+  --ot-ink: #202226;
   --ot-up: #26a69a;
   --ot-down: #ff5252;
   --ot-ask: #ff9800;
-  --ot-font-display: 'Syne', 'Segoe UI', sans-serif;
-  --ot-font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
+  --ot-font-display: 'Instrument Serif', Georgia, serif;
+  --ot-font-body: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --ot-font-mono: 'IBM Plex Mono', monospace;
 }

@@ -1,62 +1,116 @@
-<article class="about ot-container">
-  <header class="about__header ot-motion-hero">
-    <p class="about__eyebrow">About</p>
-    <h1 class="about__title">Approach over theater</h1>
-    <p class="about__lede">
-      OpenTrading is a source-available trading workstation. We build for people
-      who want charts, market data, and AI tools in one place — without renting
-      a black box forever.
+<article class="editorial ot-container">
+  <header class="editorial__header ot-motion-hero">
+    <p class="ot-eyebrow">About / The OpenTrading approach</p>
+    <h1>A clearer view.<br /><em>Not a crystal ball.</em></h1>
+    <p class="editorial__lede">
+      OpenTrading brings market data, charts and AI-assisted analysis into a
+      workstation you can run yourself. The tools help you explore. The judgment
+      stays with you.
     </p>
   </header>
 
-  <section class="about__section ot-motion-reveal" aria-labelledby="about-product">
-    <h2 id="about-product">What it is</h2>
-    <p>
-      A desktop and self-hosted stack for multi-exchange charting, order books,
-      watchlists, and AI-assisted workflows. The hosted demo exists so you can
-      kick the tires before you install anything.
-    </p>
-  </section>
-
-  <section class="about__section" aria-labelledby="about-license">
-    <h2 id="about-license">License honesty</h2>
-    <p>
-      The code ships under Business Source License (BUSL). You can read it, run
-      it, and contribute. Redistributing it as a competing hosted service has
-      limits — that is intentional, and it is written in the license, not hidden
-      in marketing fine print.
-    </p>
-    <p>
-      <a [href]="urls.license" rel="noopener noreferrer">Read the BUSL text on GitHub</a>
-    </p>
-  </section>
-
-  <section class="about__section" aria-labelledby="about-risk">
-    <h2 id="about-risk">Risk</h2>
-    <p>
-      Software does not remove market risk. OpenTrading is not a broker, not an
-      advisor, and not a promise of returns. Use the hosted legal gate on the
-      demo, and treat every model output as something you still have to verify.
-    </p>
-    <p>
-      <a [href]="urls.demo" rel="noopener noreferrer"
-        >Open the hosted demo (disclaimer first)</a
+  <div class="editorial__body">
+    <nav class="editorial__nav" aria-label="On this page">
+      <a routerLink="." fragment="workstation"
+        ><span>01</span> The workstation</a
       >
-    </p>
-  </section>
+      <a routerLink="." fragment="principles"><span>02</span> The approach</a>
+      <a routerLink="." fragment="license"><span>03</span> The license</a>
+      <a routerLink="." fragment="risk"><span>04</span> Understanding risk</a>
+    </nav>
+    <div class="editorial__content">
+      <section id="workstation" aria-labelledby="about-product">
+        <h2 id="about-product">The market, in context.</h2>
+        <p>
+          Follow markets across exchanges, keep watchlists close to your charts,
+          explore order books and layer technical indicators into your analysis.
+          AI chat, pattern recognition and trading-plan workflows provide
+          another way to examine the information.
+        </p>
+        <p>
+          Start with the hosted demo, run the application with Docker, or
+          explore the Electron and Tauri desktop shells. Some exchange and AI
+          workflows need external services, model providers or your own
+          credentials.
+        </p>
+        <a class="ot-text-link" [href]="urls.demo"
+          >Explore the workstation <span aria-hidden="true">↗</span></a
+        >
+      </section>
 
-  <section class="about__section" aria-labelledby="about-build">
-    <h2 id="about-build">Build with us</h2>
-    <p>
-      Prefer ports and architecture over slogans? The developer site is for
-      install, MCP, and contribution paths. The forum is for support and
-      showcase — read the guidelines before you post.
-    </p>
-    <p class="about__links">
-      <a [href]="urls.developers" rel="noopener noreferrer">open-trading.dev</a>
-      <a [href]="urls.forum" rel="noopener noreferrer">forum.open-trading.ai</a>
-      <a routerLink="/community">Forum guidelines</a>
-      <a [href]="urls.github" rel="noopener noreferrer">GitHub</a>
-    </p>
-  </section>
+      <section id="principles" aria-labelledby="about-principles">
+        <h2 id="about-principles">A workstation of your own.</h2>
+        <dl class="principles">
+          <div>
+            <dt>See how it works.</dt>
+            <dd>
+              The source is available to read. Explore the services, the data
+              flows and the tools behind the interface.
+            </dd>
+          </div>
+          <div>
+            <dt>Choose your setup.</dt>
+            <dd>
+              Run locally, configure your providers and keep control of the
+              stack. Self-hosting also means taking responsibility for
+              configuration and data.
+            </dd>
+          </div>
+          <div>
+            <dt>Question the output.</dt>
+            <dd>
+              Indicators and models are tools for investigation, not guarantees.
+              Check the inputs and test an interpretation before relying on it.
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="license" aria-labelledby="about-license">
+        <h2 id="about-license">Source-available. Clearly stated.</h2>
+        <p>
+          OpenTrading is distributed under the
+          <strong>Business Source License 1.1</strong>, not an OSI open-source
+          license.
+        </p>
+        <p>
+          The license permits learning, research, development and contribution.
+          Its Additional Use Grant covers personal cryptocurrency market
+          analysis and internal organizational use, subject to its restrictions.
+          Commercial exploitation, including competing hosted services and
+          white-label resale, requires separate permission.
+        </p>
+        <p>
+          The full license defines the rights, restrictions and transition
+          terms.
+        </p>
+        <a class="ot-text-link" [href]="urls.license"
+          >Read the license <span aria-hidden="true">↗</span></a
+        >
+      </section>
+
+      <section id="risk" aria-labelledby="about-risk">
+        <h2 id="about-risk">Better tools do not remove risk.</h2>
+        <p>
+          Trading can result in loss of capital. OpenTrading is not a broker,
+          investment adviser or signal service, and it does not promise returns.
+          Market data can be incomplete or delayed. Model-generated analysis can
+          be incorrect.
+        </p>
+        <p>
+          Read the risk disclaimer and privacy notice presented by the hosted
+          demo. Review how your own deployment handles credentials, providers
+          and data before using it.
+        </p>
+        <div class="editorial__links">
+          <a class="ot-text-link" [href]="urls.docs"
+            >Read the documentation <span aria-hidden="true">↗</span></a
+          >
+          <a class="ot-text-link" routerLink="/community"
+            >Join the conversation <span aria-hidden="true">→</span></a
+          >
+        </div>
+      </section>
+    </div>
+  </div>
 </article>

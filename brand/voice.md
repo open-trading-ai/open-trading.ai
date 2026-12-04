@@ -9,7 +9,7 @@ before you install.
 ## Tone
 
 - Product-first and concrete: show the real UI, name the ports, admit the license.
-- Witty and adult: dry humor welcome; no cartoon voice, no mascot banter.
+- Calm and precise: no snark, inflated promises, or commentary about the website.
 - Calm depth when explaining approach, risk, or architecture — short paragraphs,
   no hype stack.
 
@@ -24,5 +24,26 @@ before you install.
 
 - Purple AI gradients, crypto-bro slang, or “revolutionary platform” filler.
 - Fake dashboards of stats, floating badge stickers, or inset hero cards.
-- Invent a character/mascot; the mark is the OT key SVG only.
+- Replace the OT mark with the mascot or combine them into a raster badge.
 - Soften disclaimers or bury hosted-demo limits.
+
+## Visual identity
+
+- OT is the navigation mark and favicon. Render the wordmark as real text.
+- The existing colorful toucan is the mascot. Keep its colors against charcoal,
+  white and restrained gray surfaces; do not recolor the site blue to match it.
+- Use Instrument Serif for editorial product headings, IBM Plex Sans for body
+  text, and IBM Plex Mono for small labels. Fonts are self-hosted with their OFL
+  license files in the public fonts directory.
+- No embedded app or tablet mockup. Real product screenshots are static previews,
+  clearly labeled, with a separate link to the full hosted demo.
+- Honor reduced-motion preferences; the page must work without decorative motion.
+
+## Image sources
+
+The hero uses an optimized export of the supplied
+`OpenTrading Toucan Brand Identity Sheet (10).png`; originals are unchanged.
+The workstation preview is a browser capture of the public hosted demo, showing
+market charts and a watchlist without private accounts or credentials. It is not
+a live quote feed. Retake the capture when the interface changes rather than
+fabricating product controls or data.

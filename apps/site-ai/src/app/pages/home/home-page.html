@@ -1,128 +1,291 @@
-<section class="hero ot-container" aria-labelledby="hero-title">
-  <div class="hero__copy ot-motion-hero">
-    <p class="hero__eyebrow">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__index ot-container">
+    <p class="ot-eyebrow">An open view of the market</p>
+    <span class="ot-eyebrow hero__edition">Independent by design / 01</span>
+  </div>
+  <div class="hero__body ot-container">
+    <div class="hero__copy ot-motion-hero">
+      <h1 id="hero-title">Open<br /><em>Trading.</em></h1>
+      <p class="hero__statement">Your markets. Your perspective.</p>
+      <p class="hero__description">
+        Charts, market data and AI-assisted analysis in one workstation. Run it
+        yourself. Make it your own.
+      </p>
+      <div class="hero__actions">
+        <a class="ot-btn ot-btn--primary" [href]="urls.demo">
+          Explore the demo <span aria-hidden="true">↗</span>
+        </a>
+        <a class="hero__explore" href="#workstation">
+          Meet the workstation <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <p class="hero__note">
+        Self-hosted &amp; desktop
+        <span aria-hidden="true">/</span> Source-available
+      </p>
+    </div>
+    <div
+      class="hero__scene ot-motion-hero-delay"
+      role="img"
+      aria-label="The colorful OpenTrading toucan"
+    >
+      <div class="hero__grid" aria-hidden="true"></div>
+      <span class="scene__coordinate scene__coordinate--top" aria-hidden="true"
+        >OT / A DIFFERENT PERSPECTIVE</span
+      >
+      <svg
+        class="scene__chart"
+        viewBox="0 0 600 520"
+        fill="none"
+        aria-hidden="true"
+      >
+        <path
+          d="M0 390H600M0 285H600M0 180H600M105 40V500M300 40V500M495 40V500"
+          stroke="currentColor"
+          stroke-opacity=".12"
+        />
+        <path
+          d="M0 412L38 400L61 419L96 350L127 368L168 289L204 310L231 249L263 275L300 218L339 243L373 163L407 188L444 134L472 157L510 77L551 94L600 44"
+          stroke="currentColor"
+          stroke-opacity=".3"
+          stroke-width="1"
+        />
+        <path
+          d="M0 448L59 441L110 402L172 418L230 362L286 370L348 308L407 327L469 269L525 280L600 213"
+          stroke="currentColor"
+          stroke-opacity=".1"
+          stroke-dasharray="3 6"
+        />
+        <circle
+          cx="472"
+          cy="157"
+          r="4"
+          fill="currentColor"
+          fill-opacity=".45"
+        />
+        <path
+          d="M466 157H448M478 157H496M472 151V133M472 163V181"
+          stroke="currentColor"
+          stroke-opacity=".4"
+        />
+      </svg>
       <img
-        class="hero__mark"
-        src="/brand/app-icon-ot.svg"
+        class="scene__toucan"
+        src="/images/toucan.webp"
+        srcset="/images/toucan-small.webp 360w, /images/toucan.webp 580w"
+        sizes="(max-width: 768px) 80vw, 460px"
         alt=""
-        decoding="async"
+        width="580"
+        height="519"
+        fetchpriority="high"
       />
-      <span>OpenTrading</span>
-    </p>
-    <h1 id="hero-title" class="hero__title">
-      A trading workstation you can actually run.
-    </h1>
-    <p class="hero__lede">
-      Charts, exchanges, and AI workflows in one place — try the hosted demo, or
-      clone the source and own the stack.
-    </p>
-    <div class="hero__actions">
-      <a
-        class="ot-btn ot-btn--primary"
-        [href]="urls.demo"
-        rel="noopener noreferrer"
-        >Try the demo</a
-      >
-      <a
-        class="ot-btn ot-btn--ghost"
-        [href]="urls.github"
-        rel="noopener noreferrer"
-        >View on GitHub</a
-      >
+      <div class="scene__baseline" aria-hidden="true">
+        <span>OBSERVE</span><span>UNDERSTAND</span><span>DECIDE</span>
+      </div>
+      <p class="scene__caption">
+        <span class="scene__cross" aria-hidden="true">+</span> Independent
+        tools. An open perspective.
+      </p>
     </div>
   </div>
-
-  <div
-    class="hero__demo ot-motion-hero-delay"
-    aria-label="Live product preview"
-  >
-    <div class="demo-chrome ot-motion-demo-pulse">
-      <div class="demo-chrome__bar">
-        <span class="demo-chrome__dots" aria-hidden="true"></span>
-        <span class="demo-chrome__url">demo.open-trading.ai</span>
-        <a
-          class="demo-chrome__open"
-          [href]="urls.demo"
-          rel="noopener noreferrer"
-          target="_blank"
-          >Open</a
-        >
-      </div>
-      <div class="demo-chrome__stage">
-        <iframe
-          class="demo-chrome__frame"
-          title="OpenTrading hosted demo"
-          [src]="demoSrc"
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
-        <div class="demo-chrome__fallback">
-          <p>
-            Live frame prefers the hosted demo. If your browser blocks the
-            embed, open it full-screen.
-          </p>
-          <a
-            class="ot-btn ot-btn--primary"
-            [href]="urls.demo"
-            rel="noopener noreferrer"
-            >Launch demo</a
-          >
-        </div>
-      </div>
+  <div class="hero__rail">
+    <div class="ot-container hero__rail-inner">
+      <span class="ot-eyebrow">One workstation.</span>
+      <span>Multiple exchanges</span>
+      <span>Technical indicators</span>
+      <span>AI-assisted workflows</span>
+      <a href="#workstation" aria-label="Discover the workstation"
+        ><span aria-hidden="true">↓</span></a
+      >
     </div>
   </div>
 </section>
 
 <section
-  class="features ot-container ot-motion-reveal"
-  aria-labelledby="features-title"
+  id="workstation"
+  class="workstation"
+  aria-labelledby="workstation-title"
 >
-  <h2 id="features-title" class="ot-section-title">One job per surface</h2>
-  <p class="ot-section-lede">
-    No purple pitch deck. Four things the product is for — and the license line
-    we will not bury.
-  </p>
-  <ul class="features__list">
-    @for (feature of features; track feature.title) {
-    <li class="features__item">
-      <h3 class="features__title">{{ feature.title }}</h3>
-      <p class="features__body">{{ feature.body }}</p>
-    </li>
-    }
-  </ul>
+  <div class="ot-container">
+    <div class="section-heading">
+      <p class="ot-eyebrow">01 / The workstation</p>
+      <div class="section-heading__row">
+        <h2 id="workstation-title" class="ot-section-title">
+          The whole picture.<br /><em>Your own point of view.</em>
+        </h2>
+        <p>
+          Follow the price. Read the indicators. Keep the market context close.
+          A workspace built around the way you look at markets.
+        </p>
+      </div>
+    </div>
+    <figure class="product">
+      <a
+        class="product__image"
+        href="/images/workstation.webp"
+        target="_blank"
+        rel="noopener"
+        aria-label="View full size OpenTrading workstation preview (opens in a new tab)"
+      >
+        <img
+          src="/images/workstation.webp"
+          srcset="
+            /images/workstation-small.webp  960w,
+            /images/workstation.webp       1600w
+          "
+          sizes="(max-width: 768px) 100vw, 1216px"
+          alt="OpenTrading workstation with a Bitcoin chart, volume, technical indicators and a multi-exchange watchlist."
+          width="1600"
+          height="1000"
+          loading="lazy"
+          decoding="async"
+        />
+        <span class="product__enlarge"
+          >View full size <span aria-hidden="true">↗</span></span
+        >
+      </a>
+      <figcaption>
+        <span
+          >Product preview <span aria-hidden="true">/</span> Market data shown
+          is a snapshot, not a live feed.</span
+        >
+        <a [href]="urls.demo"
+          >Open the real thing <span aria-hidden="true">↗</span></a
+        >
+      </figcaption>
+    </figure>
+    <div class="workstation__details">
+      <div>
+        <span class="ot-eyebrow">01.1 / Follow</span>
+        <h3>Markets, side by side.</h3>
+        <p>
+          Multi-exchange watchlists, order books and market details, without
+          losing your chart.
+        </p>
+      </div>
+      <div>
+        <span class="ot-eyebrow">01.2 / Read</span>
+        <h3>Find your context.</h3>
+        <p>
+          Price, volume and technical indicators in a workspace you can arrange
+          around your analysis.
+        </p>
+      </div>
+      <div>
+        <span class="ot-eyebrow">01.3 / Explore</span>
+        <h3>Another perspective.</h3>
+        <p>
+          AI chat, pattern recognition and trading-plan workflows alongside the
+          market. Always yours to verify.
+        </p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="approach ot-container" aria-labelledby="approach-title">
-  <div class="approach__panel">
-    <h2 id="approach-title" class="ot-section-title">Built to be understood</h2>
-    <p class="ot-section-lede">
-      We care more about a workstation you can audit than a landing page that
-      promises alpha. Read the approach — then decide if the demo earns five
-      minutes.
-    </p>
-    <div class="approach__actions">
-      <a class="ot-btn ot-btn--ghost" routerLink="/about"
-        >About &amp; approach</a
-      >
-      <a
-        class="ot-btn ot-btn--ghost"
-        [href]="urls.developers"
-        rel="noopener noreferrer"
-        >Build on OpenTrading</a
+<section class="perspective" aria-labelledby="perspective-title">
+  <div class="ot-container perspective__inner">
+    <div>
+      <p class="ot-eyebrow">02 / A thinking partner</p>
+      <h2 id="perspective-title" class="ot-section-title">
+        More context.<br /><em>Not more certainty.</em>
+      </h2>
+    </div>
+    <div class="perspective__copy">
+      <p class="perspective__lede">
+        Bring AI into your analysis.<br />Keep the decisions with you.
+      </p>
+      <p>
+        Explore chart patterns, discuss a market and work through a trading
+        plan. Connect a supported model provider or a local Ollama instance to
+        your own setup.
+      </p>
+      <p class="perspective__note">
+        Model outputs can be wrong. Review the data, question the analysis and
+        understand the risk. Some workflows require external services or your
+        own credentials.
+      </p>
+      <a class="ot-text-link" routerLink="/about"
+        >The OpenTrading approach <span aria-hidden="true">↗</span></a
       >
     </div>
   </div>
 </section>
 
-<section class="risk ot-container" aria-labelledby="risk-title">
-  <h2 id="risk-title" class="risk__title">Risk, plainly</h2>
-  <p class="risk__body">
-    Markets can erase capital. OpenTrading does not execute trades for you as a
-    broker, does not guarantee outcomes, and is not financial advice. The hosted
-    demo shows the product under a legal gate — accept it there before you dig
-    in.
-  </p>
-  <a [href]="urls.demo" rel="noopener noreferrer"
-    >Hosted disclaimer &amp; privacy →</a
+<section class="run ot-container" aria-labelledby="run-title">
+  <div class="section-heading">
+    <p class="ot-eyebrow">03 / On your terms</p>
+    <div class="section-heading__row">
+      <h2 id="run-title" class="ot-section-title">
+        Your workstation.<br /><em>Your way to run it.</em>
+      </h2>
+      <p>
+        Start with a look around. Go deeper with a local stack, or explore the
+        desktop builds.
+      </p>
+    </div>
+  </div>
+  <div class="run__paths">
+    <article>
+      <span class="run__number" aria-hidden="true">01</span>
+      <h3>Take a look.</h3>
+      <p>
+        Open the hosted demo in your browser. Explore the workstation before
+        setting up your own.
+      </p>
+      <a class="ot-text-link" [href]="urls.demo"
+        >Open demo <span aria-hidden="true">↗</span></a
+      >
+      <small>Risk and privacy notice on entry.</small>
+    </article>
+    <article>
+      <span class="run__number" aria-hidden="true">02</span>
+      <h3>Make it yours.</h3>
+      <p>
+        Run the application with Docker. Keep your configuration and data in a
+        stack you manage.
+      </p>
+      <a class="ot-text-link" [href]="urls.getStarted"
+        >Self-hosting guide <span aria-hidden="true">↗</span></a
+      >
+      <small>Development defaults require configuration.</small>
+    </article>
+    <article>
+      <span class="run__number" aria-hidden="true">03</span>
+      <h3>At your desk.</h3>
+      <p>
+        Explore the Electron and Tauri desktop shells, their prerequisites and
+        packaging guides.
+      </p>
+      <a class="ot-text-link" [href]="urls.desktop"
+        >Desktop builds <span aria-hidden="true">↗</span></a
+      >
+      <small>Platform-specific setup applies.</small>
+    </article>
+  </div>
+</section>
+
+<section class="build" aria-labelledby="build-title">
+  <div class="ot-container build__inner">
+    <p class="ot-eyebrow">For the ones who build</p>
+    <div class="build__copy">
+      <h2 id="build-title">Open the hood.</h2>
+      <p>
+        Rust services. Angular workspace. WASM indicators. MCP tools.<br />Read
+        the source, connect your tools and help shape what comes next.
+      </p>
+    </div>
+    <a class="ot-btn ot-btn--ghost" [href]="urls.developers"
+      >For developers <span aria-hidden="true">↗</span></a
+    >
+  </div>
+</section>
+
+<section class="closing ot-container" aria-labelledby="closing-title">
+  <p class="ot-eyebrow">A different perspective starts here</p>
+  <h2 id="closing-title">See it <em>for yourself.</em></h2>
+  <a class="ot-btn ot-btn--primary" [href]="urls.demo"
+    >Explore OpenTrading <span aria-hidden="true">↗</span></a
   >
+  <p>Software for analysis. Not financial advice.</p>
 </section>

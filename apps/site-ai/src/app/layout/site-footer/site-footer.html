@@ -1,24 +1,34 @@
 <footer class="footer">
   <div class="footer__inner ot-container">
     <div class="footer__brand">
-      <img
-        class="footer__mark"
-        src="/brand/app-icon-ot.svg"
-        alt=""
-        decoding="async"
-      />
+      <a class="footer__identity" routerLink="/" aria-label="OpenTrading home">
+        <img
+          class="footer__mark"
+          src="/brand/app-icon-ot.svg"
+          alt=""
+          width="34"
+          height="34"
+        />
+        <span>OpenTrading</span>
+      </a>
       <p class="footer__tag">
-        Source-available trading workstation. Charts, exchanges, AI — run it
-        yourself or try the hosted demo.
+        An open view of the market.<br />
+        A workstation of your own.
       </p>
+      <span class="footer__license">Source-available / BUSL-1.1</span>
     </div>
     <nav class="footer__cols" aria-label="Footer">
       <div>
         <h2 class="footer__heading">Product</h2>
         <ul>
-          <li><a [href]="urls.demo" rel="noopener noreferrer">Hosted demo</a></li>
+          <li>
+            <a [href]="urls.demo" rel="noopener noreferrer">Hosted demo</a>
+          </li>
           <li><a [href]="urls.github" rel="noopener noreferrer">GitHub</a></li>
-          <li><a [href]="urls.developers" rel="noopener noreferrer">Developers</a></li>
+          <li>
+            <a [href]="urls.developers" rel="noopener noreferrer">Developers</a>
+          </li>
+          <li><a [href]="urls.docs">Documentation</a></li>
         </ul>
       </div>
       <div>
@@ -30,7 +40,7 @@
         </ul>
       </div>
       <div>
-        <h2 class="footer__heading">Support development</h2>
+        <h2 class="footer__heading">Support</h2>
         <ul>
           <li>
             <a [href]="urls.buyMeACoffee" rel="noopener noreferrer"
@@ -59,11 +69,12 @@
         </ul>
       </div>
     </nav>
-    <p class="footer__risk">
-      Trading involves risk of loss. OpenTrading is software — not investment
-      advice, not a broker, not a signal service. Read the disclaimer before you
-      trade with real money.
-    </p>
-    <p class="footer__copy">© {{ year }} OpenTrading</p>
+    <div class="footer__bottom">
+      <p class="footer__copy">© {{ year }} OpenTrading</p>
+      <p class="footer__risk">
+        Trading involves risk of loss. Not a broker, signal service or financial
+        advice. Read the risk and privacy notice before using the demo.
+      </p>
+    </div>
   </div>
 </footer>

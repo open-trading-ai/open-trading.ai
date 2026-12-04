@@ -1,24 +1,44 @@
 <header class="header">
   <div class="header__inner ot-container">
-    <a class="header__brand" routerLink="/" aria-label="OpenTrading home">
-      <img
-        class="header__mark"
-        src="/brand/app-icon-ot.svg"
-        alt=""
-        decoding="async"
-      />
-      <span class="header__wordmark">OpenTrading</span>
+    <a
+      class="header__brand"
+      routerLink="/"
+      aria-label="OpenTrading home"
+      (click)="closeMenu()"
+    >
+      <img src="/brand/app-icon-ot.svg" alt="" width="34" height="34" />
+      <span>OpenTrading<span class="header__domain">.ai</span></span>
     </a>
-    <nav class="header__nav" aria-label="Primary">
-      <a routerLink="/" routerLinkActive="is-active" [routerLinkActiveOptions]="{ exact: true }"
-        >Home</a
+    <button
+      #menuButton
+      class="header__menu"
+      type="button"
+      aria-controls="primary-navigation"
+      [attr.aria-expanded]="menuOpen()"
+      (click)="toggleMenu()"
+    >
+      {{ menuOpen() ? 'Close' : 'Menu' }}
+      <span aria-hidden="true">{{ menuOpen() ? '−' : '+' }}</span>
+    </button>
+    <nav
+      id="primary-navigation"
+      class="header__nav"
+      [class.is-open]="menuOpen()"
+      aria-label="Primary"
+    >
+      <a routerLink="/" fragment="workstation" (click)="closeMenu()"
+        >The workstation</a
       >
-      <a routerLink="/about" routerLinkActive="is-active">About</a>
-      <a [href]="urls.developers" rel="noopener noreferrer">Developers</a>
-      <a [href]="urls.github" rel="noopener noreferrer">GitHub</a>
+      <a routerLink="/about" routerLinkActive="is-active" (click)="closeMenu()"
+        >About</a
+      >
+      <a [href]="urls.developers"
+        >Developers <span aria-hidden="true">↗</span></a
+      >
+      <a [href]="urls.docs">Docs <span aria-hidden="true">↗</span></a>
     </nav>
-    <a class="ot-btn ot-btn--primary header__cta" [href]="urls.demo" rel="noopener noreferrer">
-      Try the demo
-    </a>
+    <a class="header__cta" [href]="urls.demo"
+      >Open demo <span aria-hidden="true">↗</span></a
+    >
   </div>
 </header>
