@@ -24,14 +24,18 @@ before you install.
 
 - Purple AI gradients, crypto-bro slang, or “revolutionary platform” filler.
 - Fake dashboards of stats, floating badge stickers, or inset hero cards.
-- Replace the OT mark with the mascot or combine them into a raster badge.
+- Combine the OT mark and mascot into a raster badge.
 - Soften disclaimers or bury hosted-demo limits.
 
 ## Visual identity
 
-- OT is the navigation mark and favicon. Render the wordmark as real text.
-- The colorful toucan is a small footer accent, not a hero illustration or a
-  chart overlay. Keep its colors; do not recolor the site blue to match it.
+- Use the colorful toucan beside the wordmark in the header and main footer
+  identity. Keep the symbolic OT mark by the footer copyright and as the favicon.
+  Render the wordmark as real text.
+- Keep the large product title and supporting copy on the left, with the
+  decorative chart on the right. The toucan is a small accent in the chart's
+  open lower-right area, not its centerpiece. Keep its colors; do not recolor
+  the site blue to match it.
 - Use Instrument Serif for editorial product headings, IBM Plex Sans for body
   text, and IBM Plex Mono for small labels. Fonts are self-hosted with their OFL
   license files in the public fonts directory.
@@ -41,7 +45,8 @@ before you install.
 
 ## Image sources
 
-The footer uses a small optimized export of the supplied
+The header and chart accent use an optimized export of the supplied
+`OpenTrading Toucan Brand Identity Sheet (3).png`. The main footer identity uses
 `OpenTrading Toucan Brand Identity Sheet (8).png`; originals are unchanged.
 The workstation preview is a browser capture of the public hosted demo, showing
 market charts and a watchlist without private accounts or credentials. It is not
