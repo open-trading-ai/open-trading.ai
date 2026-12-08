@@ -1,0 +1,42 @@
+.conversations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.conversations .ot-eyebrow {
+  font-size: 0.625rem;
+}
+
+.conversations h3 {
+  margin: 0.8rem 0 0.6rem;
+  color: var(--ot-text);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.conversations p {
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.guidelines {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.guidelines li {
+  padding-left: 0.5rem;
+}
+
+@media (max-width: 36rem) {
+  .conversations {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}

@@ -1,0 +1,97 @@
+<footer class="footer">
+  <div class="footer__inner ot-container">
+    <div class="footer__brand">
+      <a class="footer__identity" routerLink="/" aria-label="OpenTrading home">
+        <img
+          class="footer__toucan"
+          src="/brand/footer-toucan.webp"
+          alt=""
+          width="56"
+          height="56"
+          loading="lazy"
+          decoding="async"
+        />
+        <span>OpenTrading</span>
+      </a>
+      <p class="footer__tag">
+        An open view of the market.<br />
+        A workstation of your own.
+      </p>
+      <span class="footer__license">Source-available / BUSL-1.1</span>
+    </div>
+    <nav class="footer__cols" aria-label="Footer">
+      <div>
+        <h2 class="footer__heading">Product</h2>
+        <ul>
+          <li>
+            <a [href]="urls.demo" rel="noopener noreferrer">Hosted demo</a>
+          </li>
+          <li><a [href]="urls.github" rel="noopener noreferrer">GitHub</a></li>
+          <li>
+            <a [href]="urls.developers" rel="noopener noreferrer">Developers</a>
+          </li>
+          <li><a [href]="urls.docs">Documentation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Community</h2>
+        <ul>
+          <li>
+            <a [href]="urls.discussions" rel="noopener noreferrer"
+              >Discussions</a
+            >
+          </li>
+          <li><a routerLink="/community">Guidelines</a></li>
+          <li><a routerLink="/about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Support</h2>
+        <ul>
+          <li>
+            <a [href]="urls.buyMeACoffee" rel="noopener noreferrer"
+              >Buy Me a Coffee</a
+            >
+          </li>
+          <li>
+            <a [href]="urls.paypal" rel="noopener noreferrer">PayPal</a>
+          </li>
+          <li>
+            <a [href]="urls.revolut" rel="noopener noreferrer">Revolut</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Legal</h2>
+        <ul>
+          <li>
+            <a [href]="urls.demo" rel="noopener noreferrer"
+              >Risk &amp; privacy (hosted)</a
+            >
+          </li>
+          <li>
+            <a [href]="urls.license" rel="noopener noreferrer">BUSL license</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <div class="footer__bottom">
+      <div class="footer__signature">
+        <img
+          class="footer__mark"
+          src="/brand/app-icon-ot.svg"
+          alt=""
+          width="28"
+          height="28"
+          loading="lazy"
+          decoding="async"
+        />
+        <p class="footer__copy">© {{ year }} OpenTrading</p>
+      </div>
+      <p class="footer__risk">
+        Trading involves risk of loss. Not a broker, signal service or financial
+        advice. Read the risk and privacy notice before using the demo.
+      </p>
+    </div>
+  </div>
+</footer>

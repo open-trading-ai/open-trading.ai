@@ -1,0 +1,146 @@
+:host {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: block;
+}
+
+.header {
+  border-bottom: 1px solid var(--ot-border);
+  background: #111316f5;
+  backdrop-filter: blur(12px);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  min-height: 5rem;
+}
+
+.header__brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 0.75rem;
+  margin-right: auto;
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  text-decoration: none;
+}
+
+.header__brand img {
+  display: block;
+  object-fit: contain;
+}
+
+.header__domain {
+  color: var(--ot-text-muted);
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.header__nav a {
+  padding-block: 0.75rem;
+  color: var(--ot-text-muted);
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+
+.header__nav a:hover,
+.header__nav a.is-active {
+  color: var(--ot-text);
+}
+
+.header__nav a span {
+  margin-left: 0.2rem;
+  font-size: 0.7rem;
+}
+
+.header__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid #4b4d53;
+  font-size: 0.8125rem;
+  text-decoration: none;
+}
+
+.header__cta:hover {
+  color: var(--ot-on-primary);
+  background: var(--ot-primary);
+}
+
+.header__menu {
+  display: none;
+  padding: 0.65rem 0;
+  border: 0;
+  background: none;
+  color: var(--ot-text);
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+@media (max-width: 64rem) {
+  .header__inner {
+    gap: 1.25rem;
+    min-height: 4.5rem;
+  }
+
+  .header__menu {
+    display: flex;
+    gap: 0.7rem;
+  }
+
+  .header__nav {
+    position: absolute;
+    top: 100%;
+    inset-inline: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 1rem max(1.25rem, calc((100vw - 76rem) / 2));
+    border-bottom: 1px solid var(--ot-border);
+    background: var(--ot-body-bg);
+  }
+
+  .header__nav.is-open {
+    display: flex;
+  }
+
+  .header__nav a {
+    padding-block: 1rem;
+    border-bottom: 1px solid var(--ot-border);
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .header__brand {
+    gap: 0.5rem;
+    font-size: 0.95rem;
+  }
+
+  .header__brand img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header__domain {
+    display: none;
+  }
+
+  .header__cta {
+    gap: 0.5rem;
+    padding-inline: 0.6rem;
+    font-size: 0.75rem;
+  }
+}
