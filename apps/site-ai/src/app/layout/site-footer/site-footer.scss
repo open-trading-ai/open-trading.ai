@@ -69,6 +69,20 @@
   text-decoration: underline;
 }
 
+.footer__cookies {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ot-text);
+  font: inherit;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.footer__cookies:hover {
+  text-decoration: underline;
+}
+
 .footer__bottom {
   grid-column: 1 / -1;
   display: flex;
